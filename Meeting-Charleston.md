@@ -1,1 +1,1 @@
-Meeting Charleston
+For this semester, I had planned on attending a tech meeting in Charleston in order to write about it for this blog post. However, with the covid-19 shutdown of Charleston and social distancing in place, instead I'll talk about my experience with a Capture the Flag style challenge I took part in this semester with the [https://www.nationalcyberleague.org/](National Cyber League). 
